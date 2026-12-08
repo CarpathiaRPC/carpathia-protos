@@ -1,0 +1,31 @@
+# Compiled Protobuf descriptors
+*.pb
+*.desc
+
+# C++
+*.pb.h
+*.pb.cc
+
+# Python
+*_pb2.py
+*_pb2.pyi
+*_pb2_grpc.py
+
+# Go
+*.pb.go
+*_grpc.pb.go
+
+# JavaScript / TypeScript
+*_pb.js
+*_pb.d.ts
+*_grpc_pb.js
+*_grpc_pb.d.ts
+
+# Ruby
+*_pb.rb
+
+# PHP
+GPBMetadata/
+
+# C# / .NET
+*.pb.cs
