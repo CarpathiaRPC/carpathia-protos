@@ -1,4 +1,4 @@
-// Copyright 2026 SonarBeserk
+// Copyright 2026 CarpathiaRPC Authors
 // Copyright 2026 Google LLC
 //
 // Licensed under the Apache License, Version 2.0 (the "License");
@@ -17,7 +17,7 @@ syntax = "proto3";
 
 package carpathia.rpc.codes.v1;
 
-option go_package = "github.com/SonarBeserk/proto/carpathia/rpc/codes/v1;codes";
+option go_package = "github.com/CarpathiaRPC/proto/carpathia/rpc/codes/v1;codes";
 option java_multiple_files = true;
 option java_outer_classname = "CarpathiaCode";
 //option java_package = "com.google.rpc";
