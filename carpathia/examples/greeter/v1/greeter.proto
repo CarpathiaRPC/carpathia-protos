@@ -1,0 +1,72 @@
+// Copyright 2026 CarpathiaRPC Authors
+//
+// Licensed under the Apache License, Version 2.0 (the "License");
+// you may not use this file except in compliance with the License.
+// You may obtain a copy of the License at
+//
+//     http://www.apache.org/licenses/LICENSE-2.0
+//
+// Unless required by applicable law or agreed to in writing, software
+// distributed under the License is distributed on an "AS IS" BASIS,
+// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+// See the License for the specific language governing permissions and
+// limitations under the License.
+
+syntax = "proto3";
+
+package carpathia.examples.greeter.v1;
+
+option csharp_namespace = "Greeter";
+option go_package = "github.com/CarpathiaRPC/proto/carpathia/examples/greeter/v1;greeter";
+option java_multiple_files = true;
+option java_outer_classname = "Greeter";
+option java_package = "com.carpathiarpc.examples.greeter";
+option objc_class_prefix = "Greeter";
+
+// Greeter service is a basic service that will reply to the user. 
+// The service supports the concept of nicknames that will replace the given name 
+// in the response.
+service GreeterService {
+  // SayHello responds to the request using the given username
+  rpc SayHello(SayHelloRequest) returns (SayHelloResponse);
+  // GetNickname returns the nickname used for a given name,
+  // errors if no nickname was found
+  rpc GetNickname(GetNicknameRequest) returns (GetNicknameResponse);
+  // UpdateNickname changes the nickname set for a name
+  rpc UpdateNickname(UpdateNicknameRequest) returns (UpdateNicknameResponse);
+}
+
+// The information required to send a greeting
+message SayHelloRequest {
+  // The name of the user
+  string name = 1;
+}
+
+// The information returned from a greeting request
+message SayHelloResponse {
+  // The greeting message
+  string message = 1;
+}
+
+// The information required to get a nickname
+message GetNicknameRequest {
+  // The name of the user
+  string name = 1;
+}
+
+// The information returned from getting the nickname
+message GetNicknameResponse {
+  // The nickname of the user
+  string nickname = 2;
+}
+
+// The information required to update a username
+message UpdateNicknameRequest {
+  // The name of the user
+  string name = 1;
+  // The nickname of the user
+  string nickname = 2;
+}
+
+// The information returned from updating a nickname
+message UpdateNicknameResponse {}
